@@ -43,8 +43,8 @@ I enjoy transforming raw data into meaningful insights through analysis and inte
 ## 📁 Projects
 
 🚖 Uber Business Dashboard  
-🏦 Bank Customer Churn Analysis  
-📈 Sales Performance Dashboard  
+🏦 Ecommerce Analysis  
+📈 Hospital Analysis Dashboard  
 📊 Data Cleaning Projects
 
 ---
